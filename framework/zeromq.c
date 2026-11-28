@@ -57,7 +57,7 @@ void zeromq_thread() {
                     memcpy(&objEvent, zmq_msg_data(&objMessage), sizeof(objEvent));
                     
                     intEventspecifier = objEvent.event;
-                    intEventvalue = 0
+                    intEventvalue = 0;
                     charEventaddress[0] = '\0';
                     
                     zmq_msg_close(&objMessage);

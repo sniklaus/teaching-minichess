@@ -634,8 +634,8 @@
                             ;
                             
                             jQuery('#idImcs').find('td').eq(0).children()
-                                .filter('a.btn')
-                                    .addClass('disabled')
+                                .filter('button.btn')
+                                    .prop('disabled', true)
                                 .end()
                                 .find('input')
                                     .prop('disabled', true)
@@ -651,8 +651,8 @@
                                 
                             } else if (objData.strData === 'connected') {
                                 jQuery('#idImcs').find('td').eq(0).children().slice(0, 6)
-                                    .filter('a.btn')
-                                        .removeClass('disabled')
+                                    .filter('button.btn')
+                                        .prop('disabled', false)
                                     .end()
                                     .find('input')
                                         .prop('disabled', false)
@@ -661,8 +661,8 @@
                                 
                             } else if (objData.strData === 'authorized') {
                                 jQuery('#idImcs').find('td').eq(0).children().slice(6, 11)
-                                    .filter('a.btn')
-                                        .removeClass('disabled')
+                                    .filter('button.btn')
+                                        .prop('disabled', false)
                                     .end()
                                     .find('input')
                                         .prop('disabled', false)

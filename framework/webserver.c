@@ -16,6 +16,7 @@ void webserver_handler(struct mg_connection* objConnection, int intEvent, void* 
         if (objConnection->send_mbuf.len == 0) {
             if (mg_vcmp(&objRequest->uri, "/") == 0) {
                 mg_printf(objConnection, "%s", "HTTP/1.1 302 Found\r\n");
+                mg_printf(objConnection, "%s", "Transfer-Encoding: chunked\r\n");
                 mg_printf(objConnection, "%s", "Location: /assets/index.html\r\n");
                 mg_printf(objConnection, "%s", "\r\n");
                 

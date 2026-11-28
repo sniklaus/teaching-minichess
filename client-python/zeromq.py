@@ -100,5 +100,5 @@ def zeromq_start():
 def zeromq_stop():
     global zeromq_boolRunning
 
-    zeromq_boolRunning = false
+    zeromq_boolRunning = False
 # end
